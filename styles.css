@@ -239,3 +239,24 @@ body{background:var(--paper);color:var(--ink)}
 .quick-icon,.icon,.dialog-close{background:#f2e9e2}
 .city-card{border-color:#e2dcd3}
 @media(max-width:640px){.discovery-feature{box-shadow:0 10px 28px rgba(43,59,80,.12)}.trust-detail-card,.booking-form,.provider-apply{border-color:#e4ddd5}}
+
+
+/* Roadmap feature preview and useful booking shortcuts */
+.product-roadmap{margin-top:28px;padding:25px;border:1px solid #d9dfd6;border-radius:10px;background:#f5f5ef}
+.product-roadmap-heading{margin-bottom:18px}
+.product-roadmap-heading h3{font:normal clamp(24px,3vw,34px)/1.1 var(--serif);margin:9px 0 6px}
+.product-roadmap-heading p{font-size:11px;line-height:1.6;color:#737d73;margin:0}
+.product-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.product-feature{min-width:0;padding:15px;border:1px solid #e1e3da;border-radius:7px;background:var(--white)}
+.planned-status{display:inline-block;margin-bottom:9px;padding:4px 7px;border-radius:20px;background:#f3eadc;color:#8b633d;font-size:8px;font-weight:700;letter-spacing:.45px;text-transform:uppercase}
+.product-feature h4{font:normal 17px/1.15 var(--serif);margin:0 0 7px}
+.product-feature p{font-size:10px;line-height:1.55;color:#707970;margin:0}
+.quick-help{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:25px 0 22px}
+.quick-help-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:16px 17px;border:1px solid #e1e3da;border-radius:8px;background:var(--white);text-decoration:none;transition:transform .18s,border-color .18s,box-shadow .18s}
+.quick-help-card:hover{transform:translateY(-2px);border-color:#b8c3b5;box-shadow:0 7px 16px #1b302512}
+.quick-help-label{font-size:8px;letter-spacing:.8px;text-transform:uppercase;color:#778276;margin-bottom:8px}
+.quick-help-card b{font:normal 17px/1.15 var(--serif);color:var(--ink)}
+.quick-help-card p{font-size:10px;line-height:1.55;color:#737d73;margin:7px 0 12px}
+.quick-help-link{margin-top:auto;font-size:9px;font-weight:700;color:var(--green)}
+@media(max-width:900px){.product-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.product-roadmap{margin-top:20px;padding:17px}.product-feature-grid{grid-template-columns:1fr 1fr;gap:8px}.product-feature{padding:12px}.product-feature h4{font-size:15px}.product-feature p{font-size:9px}.quick-help{grid-template-columns:1fr;gap:8px;margin:18px 0}.quick-help-card{padding:14px}.quick-help-card p{margin:5px 0 8px}}
