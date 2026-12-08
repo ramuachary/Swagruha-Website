@@ -63,3 +63,12 @@
 .admin-sidebar{background:#f3efe9}
 .sidebar-note{background:#faf7f2;border-color:#e4ddd5}
 .demo-pill{background:#f2ece5}
+.admin-kpis{grid-template-columns:repeat(7,minmax(0,1fr))}
+.tracking-timeline{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;list-style:none;margin:4px 0 0;padding:14px 0 0;border-top:1px solid #e6ebe6}
+.tracking-timeline li{position:relative;border-top:3px solid #e5eae5;padding-top:8px;color:#8a958d;font-size:10px;line-height:1.35}
+.tracking-timeline li.done{border-color:#346c58;color:#274e41}
+.tracking-timeline span,.tracking-timeline small{display:block}
+.tracking-timeline small{margin-top:4px;color:#7d8980;font-size:9px}
+.status-pill.arrived,.status-pill.in_progress{background:#e7f1ef;color:#285e52}
+@media(max-width:1100px){.admin-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}.tracking-timeline{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.admin-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.tracking-timeline{grid-template-columns:repeat(2,minmax(0,1fr))}}
